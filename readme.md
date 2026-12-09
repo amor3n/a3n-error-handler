@@ -49,6 +49,11 @@ The JSON property names represent error codes, while their values represent the 
 
 ## Usage
 
+### Installation
+cargo add a3n-error-handler --git https://github.com/amor3n/a3n-error-handler
+
+npm install github:amor3n/a3n-error-handler
+
 ### Rust
 
 Rust error-code enums are generated from the shared JSON definitions.
