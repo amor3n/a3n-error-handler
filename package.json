@@ -2,7 +2,7 @@
   "name": "a3n-error-handler",
   "version": "1.0.0",
   "description": "",
-  "main": "ts/index.ts",
+  "main": "src/ts/index.ts",
   "files": [
     "./src/ts"
   ],
