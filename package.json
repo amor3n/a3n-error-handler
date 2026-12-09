@@ -1,0 +1,19 @@
+{
+  "name": "a3n-error-handler",
+  "version": "1.0.0",
+  "description": "",
+  "main": "ts/index.ts",
+  "files": [
+    "./src/ts"
+  ],
+  "scripts": {
+    "prop": "cargo run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
